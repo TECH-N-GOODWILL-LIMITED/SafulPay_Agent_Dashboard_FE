@@ -49,7 +49,7 @@ import LoadingSpinner from "../common/LoadingSpinner";
 import PageMeta from "../common/PageMeta";
 
 const phoneRegExp =
-  /^(232|\+232|0)?(25|30|31|32|33|34|40|44|50|55|66|72|73|74|75|76|77|78|79|80|88|90|99)\d{6}$/;
+  /^(232|\+232|0)?(25|30|31|32|33|34|40|44|50|55|66|71|72|73|74|75|76|77|78|79|80|88|90|99)\d{6}$/;
 
 const validationSchema = yup.object().shape({
   firstName: yup.string().required("First name is required"),
